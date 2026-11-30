@@ -3,6 +3,7 @@ name = "issue-triage-agent"
 version = "0.1.0"
 description = "An agent that triages GitHub issues: labels them, spots duplicates and drafts a first reply."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
     "anthropic>=1.0",

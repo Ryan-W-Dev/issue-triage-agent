@@ -1,5 +1,8 @@
 # issue-triage-agent
 
+[![CI](https://github.com/Ryan-W-Dev/issue-triage-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Ryan-W-Dev/issue-triage-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 An agent that triages GitHub issues. Give it a repository and an issue number and it:
 
 - works out whether the issue is a bug, feature request, question, docs problem or noise
